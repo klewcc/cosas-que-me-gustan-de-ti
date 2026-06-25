@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosas que me gustan de ti</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<main class="contenedor">
+
+    <section class="encabezado">
+        <h1>Cosas que me gustan de ti</h1>
+        <p>Quizás nunca te las había dicho, pero cada una de estas pequeñas cosas hace que me gustes un poquito más.</p>
+
+        <div class="contador" id="contenedorContador">
+            <span id="contador">0</span>/12 descubiertas
+        </div>
+    </section>
+
+    <section class="tarjetas">
+
+        <div class="tarjeta color1" onclick="voltear(this)">
+            <div class="tarjeta-inner">
+                <div class="tarjeta-front">
+                    <div class="icono-tarjeta">
+                        <i class="bi bi-emoji-smile"></i>
+                    </div>
+                    <h3>Tu cola</h3>
+                    <div class="linea-tarjeta"></div>
+                </div>
+                <div class="tarjeta-back">
+                    Porque tiene una forma bonita de quedarse en mi mente.
+                </div>
+            </div>
+        </div>
+
+        <div class="tarjeta color2" onclick="voltear(this)">
+            <div class="tarjeta-inner">
+                <div class="tarjeta-front">
+                    <div class="icono-tarjeta">
+                        <i class="bi bi-star"></i>
+                    </div>
+                    <h3>Tu forma de ser</h3>
+                    <div class="linea-tarjeta"></div>
+                </div>
+                <div class="tarjeta-back">
+                    Porque eres especial incluso cuando no intentas serlo.
+                </div>
+            </div>
+        </div>
+
+        <div class="tarjeta color3" onclick="voltear(this)">
+            <div class="tarjeta-inner">
+                <div class="tarjeta-front">
+                    <div class="icono-tarjeta">
+                        <i class="bi bi-feather"></i>
+                    </div>
+                    <h3>Tu tranquilidad</h3>
+                    <div class="linea-tarjeta"></div>
+                </div>
+                <div class="tarjeta-back">
+                    Porque contigo todo se siente más bonito y más calmado.
+                </div>
+            </div>
+        </div>
+
+        <div class="tarjeta color4" onclick="voltear(this)">
+            <div class="tarjeta-inner">
+                <div class="tarjeta-front">
+                    <div class="icono-tarjeta">
+                        <i class="bi bi-eye"></i>
+                    </div>
+                    <h3>Tu mirada</h3>
+                    <div class="linea-tarjeta"></div>
+                </div>
+                <div class="tarjeta-back">
+                    Porque hay miradas que dicen más que muchas palabras.
+                </div>
+            </div>
+        </div>
+
+        <div class="tarjeta color5" onclick="voltear(this)">
+            <div class="tarjeta-inner">
+                <div class="tarjeta-front">
+                    <div class="icono-tarjeta">
+                        <i class="bi bi-emoji-laughing"></i>
+                    </div>
+                    <h3>Tu risa</h3>
+                    <div class="linea-tarjeta"></div>
+                </div>
+                <div class="tarjeta-back">
+                    Porque escucharla puede mejorar cualquier día.
+                </div>
+            </div>
+        </div>
+
+        <div class="tarjeta color6" onclick="voltear(this)">
+            <div class="tarjeta-inner">
+                <div class="tarjeta-front">
+                    <div class="icono-tarjeta">
+                        <i class="bi bi-heart"></i>
+                    </div>
+                    <h3>Tu presencia</h3>
+                    <div class="linea-tarjeta"></div>
+                </div>
+                <div class="tarjeta-back">
+                    Porque haces que los momentos simples se sientan especiales.
+                </div>
+            </div>
+        </div>
+
+        <div class="tarjeta color1" onclick="voltear(this)">
+            <div class="tarjeta-inner">
+                <div class="tarjeta-front">
+                    <div class="icono-tarjeta">
+                        <i class="bi bi-chat"></i>
+                    </div>
+                    <h3>Tu manera de hablar</h3>
+                    <div class="linea-tarjeta"></div>
+                </div>
+                <div class="tarjeta-back">
+                    Porque siempre hay algo en ti que me gusta escuchar.
+                </div>
+            </div>
+        </div>
+
+        <div class="tarjeta color2" onclick="voltear(this)">
+            <div class="tarjeta-inner">
+                <div class="tarjeta-front">
+                    <div class="icono-tarjeta">
+                        <i class="bi bi-stars"></i>
+                    </div>
+                    <h3>Tu esencia</h3>
+                    <div class="linea-tarjeta"></div>
+                </div>
+                <div class="tarjeta-back">
+                    Porque tienes algo diferente, algo que no se encuentra en cualquiera.
+                </div>
+            </div>
+        </div>
+
+        <div class="tarjeta color3" onclick="voltear(this)">
+            <div class="tarjeta-inner">
+                <div class="tarjeta-front">
+                    <div class="icono-tarjeta">
+                        <i class="bi bi-sun"></i>
+                    </div>
+                    <h3>Lo que transmites</h3>
+                    <div class="linea-tarjeta"></div>
+                </div>
+                <div class="tarjeta-back">
+                    Porque sin hacer mucho, logras hacerme sonreír.
+                </div>
+            </div>
+        </div>
+
+        <div class="tarjeta color4" onclick="voltear(this)">
+            <div class="tarjeta-inner">
+                <div class="tarjeta-front">
+                    <div class="icono-tarjeta">
+                        <i class="bi bi-cloud"></i>
+                    </div>
+                    <h3>Pensar en ti</h3>
+                    <div class="linea-tarjeta"></div>
+                </div>
+                <div class="tarjeta-back">
+                    Porque a veces apareces en mi mente sin avisar.
+                </div>
+            </div>
+        </div>
+
+        <div class="tarjeta color5" onclick="voltear(this)">
+            <div class="tarjeta-inner">
+                <div class="tarjeta-front">
+                    <div class="icono-tarjeta">
+                        <i class="bi bi-gem"></i>
+                    </div>
+                    <h3>Lo especial que eres</h3>
+                    <div class="linea-tarjeta"></div>
+                </div>
+                <div class="tarjeta-back">
+                    Porque no necesitas hacer nada extraordinario para serlo.
+                </div>
+            </div>
+        </div>
+
+        <div class="tarjeta color-final tarjeta-final bloqueada" onclick="voltear(this)">
+    <div class="tarjeta-inner">
+
+        <div class="tarjeta-front solo-icono">
+            <div class="icono-tarjeta icono-final">
+                <i class="bi bi-question-lg"></i>
+            </div>
+        </div>
+
+        <div class="tarjeta-back">
+            LLegaste al último mensaje
+        </div>
+
+    </div>
+</div>
+
+    </section>
+
+    <div class="acciones">
+        <button class="btn-reiniciar" onclick="reiniciarTarjetas()">Volver a descubrirlas</button>
+    </div>
+
+</main>
+
+<div class="modal-final" id="modalFinal">
+    <div class="modal-contenido">
+        <h2>Gracias por llegar hasta aquí</h2>
+        <p>
+            Si leíste todas las tarjetas, solo quería que supieras una cosa:
+            me gustas mucho.
+        </p>
+        <button onclick="cerrarModal()">Cerrar</button>
+    </div>
+</div>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
